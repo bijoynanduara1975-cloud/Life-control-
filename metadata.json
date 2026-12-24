@@ -1,0 +1,6 @@
+{
+  "name": "LifeControl",
+  "description": "Offline-first daily discipline, study planner, Pomodoro focus timer, habit tracker, and motivation dashboard with XP levels and night reflections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

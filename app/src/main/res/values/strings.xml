@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">LifeControl</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_planner">Planner</string>
+    <string name="nav_habits">Habits</string>
+    <string name="nav_coach">Coach</string>
+    <string name="nav_motivation">Motivation</string>
+    <string name="notification_channel_name">Daily Reminders</string>
+    <string name="notification_channel_desc">Morning boost, study session, and night reflection check-in reminders.</string>
+    <string name="morning_notif_title">Good morning — own today</string>
+    <string name="morning_notif_body">Open LifeControl to check your top 3 non-negotiables and #1 goal.</string>
+    <string name="study_notif_title">Focus block starting</string>
+    <string name="study_notif_body">Step away from scrolling. One 25-minute deep session changes the day.</string>
+    <string name="night_notif_title">1-minute night check-in</string>
+    <string name="night_notif_body">Log one win, one distraction to cut tomorrow, and your mood score.</string>
+</resources>
