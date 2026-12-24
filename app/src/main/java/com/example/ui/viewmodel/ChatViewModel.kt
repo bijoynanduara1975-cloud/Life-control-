@@ -134,10 +134,13 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
 
     private fun formatChatError(e: Exception): String {
         val raw = e.localizedMessage ?: "Couldn't reach the coach right now."
-        return if (raw.contains("app check", ignoreCase = true)) {
-            "$raw. Restart the app from the preview launcher to refresh the App Check token, then tap Retry."
-        } else {
-            raw
+        return when {
+            raw.contains("app check", ignoreCase = true) ->
+                "$raw — Install the latest updated build (Google Play Services required for standalone APKs), or restart from the preview launcher, then tap Retry."
+            raw.contains("Unable to resolve host", ignoreCase = true) ||
+                raw.contains("Failed to connect", ignoreCase = true) ->
+                "Check your internet connection and tap Retry. ($raw)"
+            else -> raw
         }
     }
 
